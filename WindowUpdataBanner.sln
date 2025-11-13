@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WindowUpdataBanner", "WindowUpdataBanner.csproj", "{1BED20F2-0992-40C4-B5F9-ECB93A7F4D55}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1BED20F2-0992-40C4-B5F9-ECB93A7F4D55}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1BED20F2-0992-40C4-B5F9-ECB93A7F4D55}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1BED20F2-0992-40C4-B5F9-ECB93A7F4D55}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1BED20F2-0992-40C4-B5F9-ECB93A7F4D55}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
